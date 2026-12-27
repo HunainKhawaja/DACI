@@ -1,0 +1,65 @@
+42 / 42 passed
+DACI browser checks
+
+These views use fictional fixtures rendered by the same Flask templates and production assets.
+
+Run browser checks
+Inspect 
+home
+admin
+register
+student
+verify
+login
+wallet
+reduced
+Width 
+320
+390
+768
+1280
+Show view
+42 / 42 passed
+PASS  home at 320 px · viewport 320 / document 320
+PASS  login at 320 px · viewport 320 / document 320
+PASS  admin at 320 px · viewport 320 / document 320
+PASS  register at 320 px · viewport 320 / document 320
+PASS  student at 320 px · viewport 320 / document 320
+PASS  verify at 320 px · viewport 320 / document 320
+PASS  wallet at 320 px · viewport 320 / document 320
+PASS  home at 390 px · viewport 390 / document 390
+PASS  390 px navigation opens
+PASS  Touch-sized node selector updates the diagram caption
+PASS  login at 390 px · viewport 390 / document 390
+PASS  admin at 390 px · viewport 390 / document 390
+PASS  Registrar table becomes labeled mobile records
+PASS  register at 390 px · viewport 390 / document 390
+PASS  student at 390 px · viewport 390 / document 390
+PASS  Student requirement expands on a narrow viewport
+PASS  verify at 390 px · viewport 390 / document 390
+PASS  wallet at 390 px · viewport 390 / document 390
+PASS  home at 768 px · viewport 768 / document 768
+PASS  login at 768 px · viewport 768 / document 768
+PASS  admin at 768 px · viewport 768 / document 768
+PASS  register at 768 px · viewport 768 / document 768
+PASS  student at 768 px · viewport 768 / document 768
+PASS  verify at 768 px · viewport 768 / document 768
+PASS  wallet at 768 px · viewport 768 / document 768
+PASS  home at 1280 px · viewport 1280 / document 1280
+PASS  login at 1280 px · viewport 1280 / document 1280
+PASS  admin at 1280 px · viewport 1280 / document 1280
+PASS  register at 1280 px · viewport 1280 / document 1280
+PASS  student at 1280 px · viewport 1280 / document 1280
+PASS  verify at 1280 px · viewport 1280 / document 1280
+PASS  wallet at 1280 px · viewport 1280 / document 1280
+PASS  Projected SVG vertices change during animation
+PASS  Pause freezes network geometry
+PASS  Pointer moves the background grid and the projected network
+PASS  Fine-pointer movement applies card tilt
+PASS  Card returns to rest on pointer exit
+PASS  Simulated reduced-motion preference freezes the SVG
+PASS  Node selection remains usable with motion disabled
+PASS  Wrong wallet cannot submit a browser transaction
+PASS  Wallet rejection restores the action and displays the reason
+PASS  Browser-side SHA-256 matches the standard abc digest
+
